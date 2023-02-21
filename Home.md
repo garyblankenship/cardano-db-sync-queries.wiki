@@ -3,6 +3,7 @@
 References:
  - [Cardano DB Sync Interesting Queries](https://github.com/input-output-hk/cardano-db-sync/blob/master/doc/interesting-queries.md)
  - [Cardano DB Sync Schema](https://github.com/input-output-hk/cardano-db-sync/blob/master/doc/schema.md)
+ - [Cardano StackExchange](https://cardano.stackexchange.com)
 
 Let's start adding some of our own interesting queries.
 
