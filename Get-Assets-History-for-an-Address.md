@@ -19,7 +19,7 @@ WHERE
             inner join ma_tx_out as mtx on ma.id = mtx.ident
             inner join tx_out as txo on mtx.tx_out_id = txo.id
         WHERE
-            txo.address = 'addr1q8zdluguzslw8s6fwxvk2xysuvmnyu3ggp796kuhuw3627k6cc4qhzy2rdz0hdneztdhcpxahe3wdkd6ejuyq09ee84sk80sx8'
+            txo.address = ':address:'
     )
 ORDER BY
     convert_from(ma.name, 'UTF8'),
