@@ -8,3 +8,4 @@ Let's start adding some of our own interesting queries.
 ## Queries
  - [[Get Seconds Behind]]
  - [[Count Assets for a Policy ID]]
+ - [[Get Assets and Addresses given a Policy ID|Get Asset Addr for Policy ID]]
