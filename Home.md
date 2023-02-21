@@ -1,6 +1,9 @@
 ## Welcome to the Cardano DB Sync Queries wiki!
 
-Let's start adding some interesting queries.
+References:
+ - [Cardano DB Sync Interesting Queries](https://github.com/input-output-hk/cardano-db-sync/blob/master/doc/interesting-queries.md)
+
+Let's start adding some of our own interesting queries.
 
 ## Queries
  - [[Get Seconds Behind]]
