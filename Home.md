@@ -9,3 +9,5 @@ Let's start adding some of our own interesting queries.
  - [[Get Seconds Behind]]
  - [[Count Assets for a Policy ID]]
  - [[Get Assets and Addresses given a Policy ID|Get Asset Addr for Policy ID]]
+
+see the pages in the right column for additional queries not yet added to this list.
